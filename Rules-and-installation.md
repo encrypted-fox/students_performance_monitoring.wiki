@@ -73,7 +73,7 @@ Backend is hosted [here](https://students-monitor.herokuapp.com/)
     # /
     python manage.py runserver
     ```
-7. Go to page ```/admin ``` and perform authorization.
+7. Go to page ```/api/v0/admin ``` and perform authorization.
 8. Go to page ```/api/v0/o/applications ``` and create a new oauth2 application with the follofing data:
 
 ```
