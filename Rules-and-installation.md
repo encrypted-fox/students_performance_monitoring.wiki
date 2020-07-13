@@ -74,12 +74,13 @@ Backend is hosted [here](https://students-monitor.herokuapp.com/)
     python manage.py runserver
     ```
 7. Go to page ```/api/v0/admin ``` and perform authorization.
-8. Go to page ```/api/v0/o/applications ``` and create a new oauth2 application with the follofing data:
+8. Go to page ```/api/v0/auth/o/applications ``` and create a new oauth2 application with the follofing data:
 
 ```
 Name: app, 
 Client ID: FFkBdq6jhLkR8E9fZ2yXT1TWqchqfs0KHvA4QpmZ, 
-Client Secret: jVUu2AllmRbYdvSGbPCDKzwfVWzViEUpwcilEuy0eI3wteFM2ol8XLwNA3CQb9E0wW9S1aJ14TKeS5X3xaezRnaIazkOD13gZT0iaBdu9ZBWQ5NRLzNMmHp5fpqN6nr7, 
+Client Secret: jVUu2AllmRbYdvSGbPCDKzwfVWzViEUpwcilEuy0eI3wteFM2ol8XLwNA3CQb9E0wW9S1aJ14TKeS5X3xaezRnaIazkOD13gZT0iaBdu9ZBWQ5NRLzNMmHp5fpqN6nr7,
+Client Type: Confidential, 
 Authorization Type: resource-owner passeord based
 ```
 
