@@ -60,6 +60,7 @@ Backend is hosted [here](https://students-monitor.herokuapp.com/)
     
     pipenv shell
     pipenv install
+    python manage.py makemigrations
     python manage.py migrate
     python manage.py collectstatic
     python manage.py createsuperuser
